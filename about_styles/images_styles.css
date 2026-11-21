@@ -35,6 +35,7 @@
     text-align: center;
     text-shadow: 1px 1px 0.1px rgb(255, 255, 255);
     margin-left: 400px;
+    text-decoration: underline;
 }
 .da-logline{
     font-family:'Courier New', Courier, monospace;
