@@ -1,20 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
+    padding: min(4em, 0%)
 }
 body{
-    padding: 25px;
-    margin-right: 500px;
-    margin-left: auto;
-    width: 1400px;
+    height: 100vh;
+    height: 100dvh;
+    padding: 2em;
 }
 .title {
     color: #ffffff;
     font-family:'Times New Roman', Times, serif;
-    
+    margin-bottom: 10px;
     font-size: xx-large;
-    text-align: center;
-    margin-left: 400px;
+    margin-left: auto;
 }
 .parent-element {
     display: flex;
