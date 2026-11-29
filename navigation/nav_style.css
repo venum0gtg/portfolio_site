@@ -1,26 +1,103 @@
-ul {
-  list-style-type: none;
-  margin: 0px;
-  margin-left: 779px;
-  transform: translateX(-200px);
+:root {
+  --primary-color: #505050;
+  --hover-color: #1803b6;
+  --accent-color: #2a2a2a;
+  --text-color: #ffffff;
+}
+* {
+  margin: 0;
   padding: 0;
-  overflow: hidden;
-  background-color: #2c2c2c;
+  box-sizing: border-box;
 }
-
-ul li {
-  float: left;
+html{
+  font-family:monospace;
+  color: var(--text-color)
 }
-
-ul li a {
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 14px 50px;
+body{
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+main {
+  padding: min(5em, 7%);
+}
+main p {
+  margin-top: .35em;
+}
+nav {
+  background-color: var(--primary-color);
+}
+nav ul{
+  list-style: none;
+  display: flex;
+}
+nav .home-li{
+  margin-right: auto;
+}
+nav a{
+  display: flex;
   text-decoration: none;
-  font-family: 'Courier New', Courier, monospace;
+  color: var(--text-color);
+  padding: 1em 2em;
+  transition: background-color 150ms ease;
 }
-
-ul li a:hover {
-  background-color: #0004ff;
+nav a:hover{
+  background-color: var(--hover-color);
+}
+nav a.active-link{
+  border-bottom: 2px solid var(--text-color);
+}
+nav a.accent-link{
+  background-color: var(--accent-color);
+}
+#open-sidebar-button{
+  display: none;
+  background: none;
+  border: none;
+  padding: 1em;
+  margin-left: auto;
+  cursor: pointer;
+}
+#close-sidebar-button{
+  display: none;
+  background: none;
+  border: none;
+  padding: 1em;
+  cursor: pointer;
+}
+#overlay{
+  background: rgba(0,0,0,0.5);
+  position: fixed;
+  inset: 0;
+  z-index: 9;
+  display: none;
+}
+@media screen and (max-width: 700px){
+  #open-sidebar-button, #close-sidebar-button{
+    display:block;
+  }
+  nav{
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100%;
+    width: min(15em, 100%);
+    z-index: 10;
+    transition: right 300ms ease-out;
+  }
+  nav.show{
+    right: 0;
+  }
+  nav.show ~ #overlay{
+    display: block;
+  }
+  nav ul{
+    width: 100%;
+    flex-direction: column;
+  }
+  nav a.active-link{
+    border-bottom: none;
+  }
+  nav .home-li{
+    margin-right: unset;
+  }
 }

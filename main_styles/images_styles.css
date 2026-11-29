@@ -2,15 +2,15 @@
     display: block;
     margin-right: auto;
     margin-top: 40px;
-    width: 500px;
-    height: 300px
+    max-width: 500px;
+    max-height: 300px
 }
 .welcome{
     font-family: 'Courier New', Courier, monospace;
     font-size: medium;
     color: white;
     margin-bottom: 385px;
-    margin-right: 510px;
+    margin-right: auto;
 }
 .da-title{
     font-family: Georgia, 'Times New Roman', Times, serif;
@@ -32,14 +32,16 @@
     color: white;
     font-size: x-large;
     text-align: center;
-    margin-left: 400px;
+    margin-left: 5%;
+    text-shadow: rgb(255, 0, 0);
 }
 .da-logline{
     font-family:'Courier New', Courier, monospace;
     color: white;
     font-size: small;
     text-align: justify;
-    margin-left: 450px;
+    margin-left: 30%;
+    margin-right: 17%;
 }
 figcaption{
     color:white;
@@ -69,5 +71,26 @@ figcaption{
     100%{
         transform: scale(0.8);
         color:rgb(255, 255, 255);
+    }
+}
+
+@media screen and (max-width: 700px){
+    .da-header{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: white;
+        font-size: x-large;
+        text-align: center;
+        margin-left: 45%;
+        text-decoration: underline;
+        text-shadow: 1px 1px 0 rgb(255, 255, 255);
+
+    }
+    .da-logline{
+        font-family:'Courier New', Courier, monospace;
+        color: white;
+        font-size: small;
+        text-align: justify;
+        margin-left: 20%;
+        margin-right: -25%;
     }
 }
