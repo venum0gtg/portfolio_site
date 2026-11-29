@@ -25,15 +25,17 @@
     font-size: small;
     color: white;
     align-self: flex-start;
-    margin-top: 30px;
+    margin-top: 30%;
 }
 .da-header{
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: white;
     font-size: x-large;
     text-align: center;
+    margin-top: 2%;
     margin-left: 5%;
-    text-shadow: rgb(255, 0, 0);
+    text-shadow: 1px 1px 0px rgb(255, 255, 255);
+    text-decoration: underline;
 }
 .da-logline{
     font-family:'Courier New', Courier, monospace;
@@ -42,6 +44,7 @@
     text-align: justify;
     margin-left: 30%;
     margin-right: 17%;
+    margin-top: 2%;
 }
 figcaption{
     color:white;
@@ -57,6 +60,11 @@ figcaption{
     align-items: center;
     margin-left: 190px;
     margin-top: 50px;
+}
+.figure{
+    width:383px;
+    height: 495px;
+    margin-left: 5%;
 }
 
 @keyframes animate-click-here{
@@ -80,6 +88,7 @@ figcaption{
         color: white;
         font-size: x-large;
         text-align: center;
+        margin-top: -10%;
         margin-left: 45%;
         text-decoration: underline;
         text-shadow: 1px 1px 0 rgb(255, 255, 255);

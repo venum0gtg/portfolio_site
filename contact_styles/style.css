@@ -1,40 +1,41 @@
-/* Style inputs with type="text", select elements and textareas */
-input[type=text], select, textarea {
-  width: 100%; /* Full width */
-  padding: 12px; /* Some padding */ 
-  border: 1px solid #ccc; /* Gray border */
-  box-sizing: border-box; /* Make sure that padding and width stays in place */
-  margin-top: 6px; /* Add a top margin */
-  margin-bottom: 16px; /* Bottom margin */
-  resize: vertical; /* Allow the user to vertically resize the textarea (not horizontally) */
-  font-family: 'Courier New', Courier, monospace;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.input_title{
-  color: white;
-  font-family: 'Courier New', Courier, monospace;
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    padding: min(4em, 0%)
 }
-
-/* Style the submit button with a specific background color etc */
-input[type=submit] {
-  background-color: #1483df;
-  color: white;
-  padding: 12px 20px;
-  border: none;
-  cursor: pointer;
+body{
+    height: 100vh;
+    height: 100dvh;
+    padding: 2em;
 }
-
-/* When moving the mouse over the submit button, add a darker green color */
-input[type=submit]:hover {
-  background-color: #000000;
+.title {
+    color: #ffffff;
+    font-family:'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+    font-size: xx-large;
+    margin-left: auto;
 }
-
-/* Add a background color and some padding around the form */
-.container {
-  transform: translate(525px);
-  outline-style: solid;
-  outline-color: white;
-  background-color: black;
-  width: 50%;
-  padding: 20px;
+.parent-element {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 400px;
+    margin-bottom: 0px;
+}
+.emo-bob{
+    transform: translateX(25%);
+}
+@media screen and (max-width: 700px){
+    .emo-bob{
+        width: 280px;
+        height: 280px;
+        transform: translateX(20%);
+}
 }

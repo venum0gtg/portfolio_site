@@ -4,20 +4,33 @@
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="stylesheet" href="main_styles/styles.css" />
     <link rel="stylesheet" href="about_styles/images_styles.css" />
-    <link rel="stylesheet" href="navigation/nav_style.css"
+    <link rel="stylesheet" href="navigation/nav_style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="script.js" defer></script>
   </head>
   <body>
         <h1 class="title">ISAIAH SANCHEZ</h1>
+        <button id="open-sidebar-button" onclick="openSidebar()" aria-label="open sidebar" aria-expanded="false" aria-controls="navbar" style="transform:translateY(-60px); margin-right: -40%;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="40px" width="40px" fill="#c9c9c9"><path d="M6.39,30Q5.8,30 5.4,29.6T5,28.61t0.4-0.99t0.99-0.4H33.61q0.59,0 0.99,0.4T35,28.62T34.6,29.6T33.61,30H6.39Zm0-8.61q-0.59,0-0.99-0.4T5,20t0.4-0.99t0.99-0.4H33.61q0.59,0 0.99,0.4T35,20t-0.4,0.99t-0.99,0.4H6.39Zm0-8.61q-0.59,0-0.99-0.4T5,11.38T5.4,10.4T6.39,10H33.61q0.59,0 0.99,0.4T35,11.39t-0.4,0.99t-0.99,0.4H6.39Z"/></svg>
+        </button>
+
         <!-- Navbar-->
-         <ul class="nav">
-            <li><a href="index.html">HOME</a></li>
+        <nav id="navbar">
+         <ul>
+            <li><button id="close-sidebar-button" onclick="closeSidebar()" aria-label="close sidebar">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="40px" width="40px" fill="#c9c9c9"><path d="M20,21.94L11.44,30.5q-0.4,0.4-0.97,0.4T9.5,30.5T9.1,29.53t0.4-0.97L18.06,20L9.5,11.44q-0.4-0.4-0.4-0.97T9.5,9.5t0.97-0.4t0.97,0.4L20,18.06L28.56,9.5q0.4-0.4 0.97-0.4T30.5,9.5t0.4,0.97t-0.4,0.97L21.94,20l8.56,8.56q0.4,0.4 0.4,0.97T30.5,30.5t-0.97,0.4t-0.97-0.4L20,21.94Z"/></svg>
+            </button></li>
+            <li class="home-li"><a href="index.html">HOME</a></li>
             <li><a href="archive.html">ARCHIVE</a></li>
-            <li><a href="about.html">STUFF</a></li>
-            <li><a href="contact.html">CONTACT</a></li>
+            <li><a class="active-link" aria-current="page" href="about.html">STUFF</a></li>
+            <li><a class="accent-link"href="contact.html">CONTACT</a></li>
          </ul>
+        </nav>
         <!--End of Navbar-->
     </div>
+
+    <div id="overlay" onclick="closeSidebar()" aria-hidden="true"></div>
 
     <div>
         <h1 class="da-header" style="color: aqua;">ABOUT ME!</h1>
@@ -26,17 +39,17 @@
                 My name is Isaiah Sanchez, as the site says. I like all sorts of stuff; music is a big one. Movies is a close second. The music I like is pretty diverse, I listen to things from western California. Where I grew up. I listen to nu-metal. Some country. I listen to all sorts of shit. I particulary like horror movies, Spider-Man movies, the Ghost Rider movie (the first one with Cage). Not much is very interesting about me... I guess?
             </p>
             <p>
-                I've been writing since 2021. During COVID, I was in California and I watched a video about cancelled Iron Man films by SuperVoid Cinema. Prior to that, I've always wanted to do something creative, whether it was animation or just drawing. I've always loved movies and just thought after watching the video "I should start writing some movies. Movies I want to see." So that's basically what I did. I began writing fanfiction for Marvel and DC characters. Now, it wasn't the fact that some Iron Man films were cancelled. It was actually the script, the David Hayter script. I found it online and began to read some of it and for some reason everything about it pulled me closer. This was at the start of highschool... I think? Yeah. So, like I said, I started writing fanfiction. Most of it sucked. But, it was still me learning the craft, the format, everything about screenwriting. Later on, I wanted to start writing original stuff. So, I tried a few times. Nothing came out of it. I was just writing really short films or just writing fanfiction. That was until more recent in I believe 2023, I wrote my first original feature. Which is terrible. But, since then I've been writing originals whether they're shorts or features. I also dabbled in comic book writing. I wrote one issue a long time ago in I think either middle school or freshman year, it was a Batman sorta comic about a character I created in 2018 called "SHADOW." I put it away and years later, about 2 years ago, I wrote 5 issues of a SHADOW series, but it's completely different than the one prior. This Shadow is a little more grounded and has more depth than before. It's inspired by THE MAXX and in my head takes place in that world.
+                <br>I've been writing since 2021. During COVID, I was in California and I watched a video about cancelled Iron Man films by SuperVoid Cinema. Prior to that, I've always wanted to do something creative, whether it was animation or just drawing. I've always loved movies and just thought after watching the video "I should start writing some movies. Movies I want to see." So that's basically what I did. I began writing fanfiction for Marvel and DC characters. Now, it wasn't the fact that some Iron Man films were cancelled. It was actually the script, the David Hayter script. I found it online and began to read some of it and for some reason everything about it pulled me closer. This was at the start of highschool... I think? Yeah. So, like I said, I started writing fanfiction. Most of it sucked. But, it was still me learning the craft, the format, everything about screenwriting. Later on, I wanted to start writing original stuff. So, I tried a few times. Nothing came out of it. I was just writing really short films or just writing fanfiction. That was until more recent in I believe 2023, I wrote my first original feature. Which is terrible. But, since then I've been writing originals whether they're shorts or features. I also dabbled in comic book writing. I wrote one issue a long time ago in I think either middle school or freshman year, it was a Batman sorta comic about a character I created in 2018 called "SHADOW." I put it away and years later, about 2 years ago, I wrote 5 issues of a SHADOW series, but it's completely different than the one prior. This Shadow is a little more grounded and has more depth than before. It's inspired by THE MAXX and in my head takes place in that world.
             </p>
             <p>
-                I use WriterSolo to write my screenplays. It's the free version of WriterDuet. I don't think it gets the updates that WriterDuet does, if it does get updates. But, I love to use it. Nearly if not all of my scripts after Don't Kill My Vibe has been written in that website.
+                <br>I use WriterSolo to write my screenplays. It's the free version of WriterDuet. I don't think it gets the updates that WriterDuet does, if it does get updates. But, I love to use it. Nearly if not all of my scripts after Don't Kill My Vibe has been written in that website.
             </p>
         </h2>
     </div>
     <div>
-        <h1 class="da-header" style="color: aqua;">STUFF I LIKE!</h1>
+        <h1 class="da-header" style="color: aqua;"><br>STUFF I LIKE!</h1>
     </div>
-    <a href="https://boxd.it/lECB5" target="_blank"><h2 style="color:red; padding-left: 750px; text-decoration: underline; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; text-shadow: 0.5px 0.5px 0.1px rgb(255, 247, 0);"><i>Check out my Letterboxd!</i></h2></a>
+    <a href="https://boxd.it/lECB5" target="_blank"><h2 class="da-letterboxd"><i>Check out my Letterboxd!</i></h2></a>
     <div class="parent-schmo">
         <figure class="da-poster">
             <img src="images/re_poster.jpeg" alt="Resident Evil poster" style="width: 270px; height: 378px;">
