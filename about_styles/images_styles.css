@@ -17,7 +17,7 @@
     font-size: large;
     color: white;
     margin-bottom: 520px;
-    transform: translateX(100px);
+    transform: translateX(100%);
     white-space: nowrap;
 }
 .da-body{
@@ -25,24 +25,23 @@
     font-size: small;
     color: white;
     align-self: flex-start;
-    margin-left: 30px;
-    margin-top: 30px;
+    margin-left: 2%;
+    margin-right: 20%
 }
 .da-header{
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: white;
     font-size: x-large;
     text-align: center;
-    text-shadow: 1px 1px 0.1px rgb(255, 255, 255);
     margin-left: 400px;
-    text-decoration: underline;
 }
 .da-logline{
     font-family:'Courier New', Courier, monospace;
     color: white;
     font-size: small;
     text-align: justify;
-    margin-left: 450px;
+    transform: translateX(40%);
+    margin-right: 40%;
 }
 .da-poster{
     margin-left: 260px;
@@ -61,6 +60,16 @@ figcaption{
     text-align: center;
     animation: animate-click-here 2s linear forwards;
     animation-iteration-count: infinite;
+}
+.da-letterboxd{
+    color:red;
+    width: 14%;
+    display: inline-block;
+    position: relative;
+    left: 790px;
+    text-decoration: underline; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    text-shadow: 0.5px 0.5px 0.1px rgb(255, 247, 0);
 }
 .parent-schmo {
     display: flex;
@@ -83,5 +92,73 @@ figcaption{
     100%{
         transform: rotate(5deg) scale(0.8);
         color:rgb(255, 255, 255);
+    }
+}
+@media screen and (max-width: 700px){
+    .da-header{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: white;
+        font-size: x-large;
+        text-align: center;
+        margin-left: 0%;
+        transform: translateX(20%);
+        text-shadow: 1px 1px 0 rgb(255, 255, 255);
+
+    }
+    /*
+    .da-body is removed when user goes on mobile. It's cleaner without it on mobile and it'd make more sense
+    if the user wants to read the "background," they can go on desktop or click my Letterboxd profile.
+    */
+    .da-body{
+        display: none; 
+    }
+    .da-letterboxd{
+        color:red;
+        width: 73%;
+        display: inline-block;
+        position: relative;
+        left: 120px;
+        text-decoration: underline; 
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+        text-shadow: 0.5px 0.5px 0.1px rgb(255, 247, 0);
+    }
+    .da-logline{
+        font-family:'Courier New', Courier, monospace;
+        color: white;
+        font-size: small;
+        text-align: justify;
+        margin-left: 0%;
+        margin-right: -15%;
+        transform: translateX(10%);
+    }
+    .main_image{
+        display: block;
+        margin-right: auto;
+        max-width: 0%;
+        max-height: 0%
+    }
+    .figure{
+        width: 295px;
+        height: 382px;
+        margin-left: -23%;
+        margin-top: -30%;
+    }
+    .da-title{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: large;
+        color: white;
+        margin-bottom: 250%;
+        transform: translateY(2000%) translateX(-320%);
+        white-space: nowrap;
+    }
+    .da-poster, figcaption{
+        transform: translateX(-120%);
+    }
+    figcaption{
+        color:white;
+        font-family: 'Courier New', Courier, monospace;
+        text-align: center;
+        margin-left: 68%;
+        animation: none;
     }
 }
